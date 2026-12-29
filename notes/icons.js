@@ -158,4 +158,5 @@ SOFTWARE.
 <symbol id="i-arrowDownToLine" viewBox="0 0 24 24"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></symbol>
 <symbol id="i-squareDashedMousePointer" viewBox="0 0 24 24"><path d="M12.034 12.681a.498.498 0 0 1 .647-.647l9 3.5a.5.5 0 0 1-.033.943l-3.444 1.068a1 1 0 0 0-.66.66l-1.067 3.443a.5.5 0 0 1-.943.033z"/><path d="M5 3a2 2 0 0 0-2 2"/><path d="M19 3a2 2 0 0 1 2 2"/><path d="M5 21a2 2 0 0 1-2-2"/><path d="M9 3h1"/><path d="M9 21h2"/><path d="M14 3h1"/><path d="M3 9v1"/><path d="M21 9v2"/><path d="M3 14v1"/></symbol>
 <symbol id="i-cornerDownLeft" viewBox="0 0 24 24"><path d="M20 4v7a4 4 0 0 1-4 4H4"/><path d="m9 10-5 5 5 5"/></symbol>
+<symbol id="i-messages" viewBox="0 0 24 24"><path d="M18 11v3a3 3 0 0 1-3 3H9L4 21v-4a3 3 0 0 1-2-3V7a3 3 0 0 1 3-3h6"/><path d="m17.5 1 1.35 3.65L22.5 6l-3.65 1.35L17.5 11l-1.35-3.65L12.5 6l3.65-1.35Z"/><path d="M6 9h4m-4 4h7"/></symbol>
 `;document.body.prepend(svg)})()
